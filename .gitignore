@@ -1,0 +1,22 @@
+# BPF (clang --target=bpf): objects + dependency files at repo root
+*.o
+*.d
+
+# Android NDK ndk-build output
+obj/
+libs/
+
+# Python (scripts/)
+__pycache__/
+*.py[cod]
+.Python
+venv/
+.env
+.venv/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
